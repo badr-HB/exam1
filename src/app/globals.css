@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+*{
+   @apply font-Inter
+}
+
+@theme{
+   --font-Inter: 'Inter','sans-serif';
+}
